@@ -64,7 +64,7 @@ Forest Network là một mạng xã hội phi tập trung dựa trên công ngh�
 
 ### Nâng cao
 
-1. Cài đặt một nốt cá nhân và đồng bộ với hệ thống. Khuyến khích các nhóm đều làm vì các nốt công cộng có thể chậm hoặc nghẽn khi có quá nhiều yêu cầu dữ liệu từ nhiều nhóm.
+1. Cài đặt một nốt cá nhân và đồng bộ với hệ thống. Khuyến khích các nhóm đều làm vì các nốt công cộng có thể chậm hoặc nghẽn khi có quá nhiều yêu cầu dữ liệu từ nhiều nhóm cũng như nâng cao tính phân tán của hệ thống
 
 2. Ứng dụng trên Android/iOS
 
