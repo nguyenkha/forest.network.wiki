@@ -36,7 +36,7 @@ Forest Network là một mạng xã hội phi tập trung (decentralized social 
 
 * Tạo tài khoản mới
 
-* Giao dịch chuyển tiền và xem lịch sử giao dịch của tài khoản
+* Chuyển tiền và xem lịch sử giao dịch của tài khoản
 
 * Đăng tải/cập nhật/bình luận/phản ứng bài viết
 
