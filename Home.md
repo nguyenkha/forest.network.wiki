@@ -6,14 +6,74 @@ Forest Network là một mạng xã hội phi tập trung dựa trên công ngh�
 
 1. Dữ liệu trên hệ thống một khi đã được chấp nhận thì không thể xóa được
 
-2. Thông tin của một đối tượng có thể được cập nhật nhiều lần nhưng mọi thay đổi đều được ghi nhận lại một cách công khai, bất cứ ai cũng có thể xem được thông tin đó
+2. Thông tin của một đối tượng có thể được cập nhật nhiều lần nhưng mọi thay đổi đều được ghi nhận lại một cách công khai
 
-3. Nội dung thông tin người dùng đăng tải lên hệ thống (bài viết) có thể được mã hóa hoặc công khai. Mã hóa nội dung bài viết sẽ được bổ sung trong phiên bản tiếp theo
+3. Thông tin người dùng đăng tải lên hệ thống có thể được mã hóa hoặc công khai
 
-4. Người dùng có thể có nhiều định danh khác nhau trên hệ thống (không giới hạn), mỗi định danh tương ứng với một  khóa công khai tương ứng (public key) và khóa bí mật (private key)
+4. Mỗi định danh tương ứng với một  khóa công khai tương ứng (public key) và khóa bí mật (private key)
 
 5. Khóa công khai chính được sử dụng như địa chỉ hoặc định danh của người dùng trên hệ thống
 
 6. Mỗi địa chỉ sở hữu một số lượng tiền ảo (không có giá trị), có thể chuyển từ địa chỉ này sang địa chỉ khác
 
-7. 
+7. Người dùng tham gia vào hệ thống bằng các tạo các giao dịch (transaction). Một thao tác của transaction có thể là: Chuyển tiền, khởi tạo định danh, cập nhật thông tin cá nhân, đăng tải bài viết, phản ứng (thích, giận, haha...), kết bạn... Dữ liệu trong giao dịch phải kèm theo chữ ký (signature) hợp lệ bằng cách sử dụng khóa bí mật của địa chỉ để ký
+
+8. Để tránh hệ thống bị tràn dữ liệu do quá người dùng tạo quá nhiều dữ liệu (rác), trong một khoảng thời gian một địa chỉ có thể gửi lên hệ thống một định mức (quota) dữ liệu nhất định dựa trên số tiền mà địa chỉ đó đang có. Khi đã hết định mức người dùng phải đợi cho đến khi định mức được khôi phục đủ cho dữ liệu mà họ muốn gửi lên hệ thống
+
+9. Giao dịch người dùng gửi lên hệ thống được gom thành những khối (block) và được nối vào khối trước đó. Toàn bộ các khối tạo thành một chuỗi khối (blockchain) chứa toàn bộ lịch sử của hệ thống
+
+10. Các khối được đồng bộ giữa các nút trong hệ thống, một số nút đặc biệt (validator) được giao quyền đề xuất và bình chọn để xác định khối tiếp theo sẽ được vào hệ thống, chu kỳ khoảng 3 giây/khối
+
+## Yêu cầu đồ án
+
+* Xây dựng trang web
+
+* Thể hiện giao diện mạng xã hội: danh sách các bài viết (cá nhân, bạn bè, theo dõi...)
+
+* Đăng nhập tài khoản bằng khóa bí mật (không gửi khóa lên internet)
+
+* Cập nhật thông tin cá nhân (tên hiển thị)
+
+* Tạo tài khoản mới
+
+* Giao dịch chuyển tiền và xem lịch sử giao dịch của tài khoản
+
+* Đăng tải/cập nhật/bình luận/phản ứng bài viết
+
+## Gợi ý thực hiện
+
+### Ứng dụng đơn giản (không cần máy chủ): Sẽ cung cấp các đoạn mã mẫu đơn giản
+
+1. Kết nối với nốt công cộng bằng các thông tin được cung cấp trước. Sử dụng thư viện  https://github.com/mappum/js-tendermint
+
+2. Truy vấn các thông của một địa chỉ: số dư tài khoản, tên, biến đếm (sequence)
+
+3. Truy vấn thông tin các giao dịch của địa chỉ (chuyển khoản, đăng thông tin...) và hiển thị thông tin trên giao diện
+
+4. Cài đặt các chức năng cơ bản bằng các tạo các giao dịch tương ứng, dùng khóa bí mật của định danh ký trên giao dịch, gửi lên nốt công cộng và chờ kết quả
+
+### Ứng dụng đầy đủ (cần có máy chủ)
+
+1. Kết nối với nốt công cộng để duyệt dữ liệu từ khối 0 trở đi cho đến khi theo kịp hệ thống, khi có khối dữ liệu mới thì tiếp tục xử lý
+
+2. Giải mã và đọc các giao dịch trong khối, đưa và cơ sở dữ liệu (tự do thiết kế, nhưng đảm bảo đầy đủ dữ liệu)
+
+3. Viết các RESTful API (tự định nghĩa) cung cấp chức năng. Lưu ý, KHÔNG GỬI khóa bí mật lên máy chủ!
+
+4. Kết nối giao diện web với API để hiển thị dữ liệu trên web
+
+### Nâng cao
+
+1. Cài đặt một nốt cá nhân và đồng bộ với hệ thống. Khuyến khích các nhóm đều làm vì các nốt công cộng có thể chậm hoặc nghẽn khi có quá nhiều yêu cầu dữ liệu từ nhiều nhóm.
+
+2. Ứng dụng trên Android/iOS
+
+3. Trang khám phá (explorer) hiển thị các khối, nội dung giao dịch...
+
+## Cách đánh giá (còn cập nhật)
+
+* Ứng dụng đơn giản, điểm đạt được tối đa của đồ án là **7**
+
+* Ứng dụng đầy đủ, điểm tối đa đạt được là **10** (KHÔNG cần cài ứng dụng đơn giản)
+
+* Phần nâng cao điểm cộng tối đa **0.5** cho mỗi mục đạt được
