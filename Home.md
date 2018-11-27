@@ -42,7 +42,7 @@ Forest Network là một mạng xã hội phi tập trung dựa trên công ngh�
 
 ## Gợi ý thực hiện
 
-### Ứng dụng đơn giản (không cần máy chủ): Sẽ cung cấp các đoạn mã mẫu đơn giản
+### Ứng dụng đơn giản (không cần máy chủ)
 
 1. Kết nối với nốt công cộng bằng các thông tin được cung cấp trước. Sử dụng thư viện  https://github.com/mappum/js-tendermint
 
