@@ -24,7 +24,7 @@ Forest Network là một mạng xã hội phi tập trung (decentralized social 
 
 10. Các khối được đồng bộ giữa các nút trong hệ thống, một số nút đặc biệt (validator) được giao quyền đề xuất và bình chọn để xác định khối tiếp theo sẽ được vào hệ thống, chu kỳ khoảng 3 giây/khối
 
-## Yêu cầu đồ án
+## Yêu cầu đồ án (sẽ cập nhật các yêu cầu cụ thể cho từng chức năng)
 
 * Xây dựng trang web
 
@@ -44,7 +44,7 @@ Forest Network là một mạng xã hội phi tập trung (decentralized social 
 
 ### Ứng dụng đơn giản (không cần máy chủ)
 
-1. Kết nối với nốt công cộng bằng các thông tin được cung cấp trước. Sử dụng thư viện  https://github.com/mappum/js-tendermint
+1. Kết nối với nốt công cộng bằng các thông tin được cung cấp trước (người dùng có thể tùy biến). Sử dụng thư viện  https://github.com/mappum/js-tendermint
 
 2. Truy vấn các thông của một địa chỉ: số dư tài khoản, tên, biến đếm (sequence)
 
@@ -62,6 +62,8 @@ Forest Network là một mạng xã hội phi tập trung (decentralized social 
 
 4. Kết nối giao diện web với API để hiển thị dữ liệu trên web
 
+5. Khác biệt với ứng dụng đơn giản là dữ liệu được lưu trữ trên máy chủ của nhóm, toàn bộ truy vấn diễn ra nội bộ nên kết quả có được một cách nhanh chóng và ổn định cũng như dễ dàng truy vấn theo nhiều cách khác nhau. Dữ liệu do nốt công công cung cấp chỉ có thể truy vấn một số trường đơn giản. Nhưng vẫn phải đảm bảo được tính thống nhất dữ liệu của toàn bộ mạng xã hội
+
 ### Nâng cao
 
 1. Cài đặt một nốt cá nhân và đồng bộ với hệ thống. Khuyến khích các nhóm đều làm vì các nốt công cộng có thể chậm hoặc nghẽn khi có quá nhiều yêu cầu dữ liệu từ nhiều nhóm cũng như nâng cao tính phi tập trung của hệ thống
@@ -69,6 +71,8 @@ Forest Network là một mạng xã hội phi tập trung (decentralized social 
 2. Ứng dụng trên Android/iOS
 
 3. Trang khám phá (explorer) hiển thị các khối, nội dung giao dịch...
+
+4. Các chức năng khác dựa vào dữ liệu có được từ ứng dụng nâng cao
 
 ## Cách đánh giá (còn cập nhật)
 
