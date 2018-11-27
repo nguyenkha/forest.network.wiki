@@ -44,29 +44,29 @@ Forest Network là một mạng xã hội phi tập trung (decentralized social 
 
 ### Ứng dụng đơn giản (không cần máy chủ)
 
-1. Kết nối với nốt công cộng bằng các thông tin được cung cấp trước (người dùng có thể tùy biến). Sử dụng thư viện  https://github.com/mappum/js-tendermint
+1. Kết nối với nút công cộng bằng các thông tin được cung cấp trước (người dùng có thể tùy biến). Sử dụng thư viện  https://github.com/mappum/js-tendermint
 
 2. Truy vấn các thông của một địa chỉ: số dư tài khoản, tên, biến đếm (sequence)
 
 3. Truy vấn thông tin các giao dịch của địa chỉ (chuyển khoản, đăng thông tin...) và hiển thị thông tin trên giao diện
 
-4. Cài đặt các chức năng cơ bản bằng các tạo các giao dịch tương ứng, dùng khóa bí mật của định danh ký trên giao dịch, gửi lên nốt công cộng và chờ kết quả
+4. Cài đặt các chức năng cơ bản bằng các tạo các giao dịch tương ứng, dùng khóa bí mật của định danh ký trên giao dịch, gửi lên nút công cộng và chờ kết quả
 
 ### Ứng dụng đầy đủ (cần có máy chủ)
 
-1. Kết nối với nốt công cộng để duyệt dữ liệu từ khối 0 trở đi cho đến khi theo kịp hệ thống, khi có khối dữ liệu mới thì tiếp tục xử lý
+1. Kết nối với nút công cộng để duyệt dữ liệu từ khối 0 trở đi cho đến khi theo kịp hệ thống, khi có khối dữ liệu mới thì tiếp tục xử lý
 
-2. Giải mã và đọc các giao dịch trong khối, đưa và cơ sở dữ liệu (tự do thiết kế, nhưng đảm bảo đầy đủ dữ liệu)
+2. Giải mã và đọc các giao dịch trong khối, đưa và cơ sở dữ liệu (tự do thiết kế, nhưng đảm bảo ĐẦY ĐỦ dữ liệu, không phải gửi lại yêu cầu lấy dữ liệu quá khứ từ nút)
 
 3. Viết các RESTful API (tự định nghĩa) cung cấp chức năng. Lưu ý, KHÔNG GỬI khóa bí mật lên máy chủ!
 
 4. Kết nối giao diện web với API để hiển thị dữ liệu trên web
 
-5. Khác biệt với ứng dụng đơn giản là dữ liệu được lưu trữ trên máy chủ của nhóm, toàn bộ truy vấn diễn ra nội bộ nên kết quả có được một cách nhanh chóng và ổn định cũng như dễ dàng truy vấn theo nhiều cách khác nhau. Dữ liệu do nốt công công cung cấp chỉ có thể truy vấn một số trường đơn giản. Nhưng vẫn phải đảm bảo được tính thống nhất dữ liệu của toàn bộ mạng xã hội
+5. Khác biệt với ứng dụng đơn giản là dữ liệu được lưu trữ trên máy chủ của nhóm, toàn bộ truy vấn diễn ra nội bộ nên kết quả có được một cách nhanh chóng và ổn định cũng như dễ dàng truy vấn theo nhiều cách khác nhau. Dữ liệu do nút công công cung cấp chỉ có thể truy vấn một số trường đơn giản. Nhưng vẫn phải đảm bảo được tính thống nhất dữ liệu của toàn bộ mạng xã hội
 
 ### Nâng cao
 
-1. Cài đặt một nốt cá nhân và đồng bộ với hệ thống. Khuyến khích các nhóm đều làm vì các nốt công cộng có thể chậm hoặc nghẽn khi có quá nhiều yêu cầu dữ liệu từ nhiều nhóm cũng như nâng cao tính phi tập trung của hệ thống
+1. Cài đặt một nút cá nhân và đồng bộ với hệ thống. Khuyến khích các nhóm đều làm vì các nốt công cộng có thể chậm hoặc nghẽn khi có quá nhiều yêu cầu dữ liệu từ nhiều nhóm cũng như nâng cao tính phi tập trung của hệ thống
 
 2. Ứng dụng trên Android/iOS
 
