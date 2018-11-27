@@ -30,6 +30,8 @@ Forest Network là một mạng xã hội phi tập trung (decentralized social 
 
 * Thể hiện giao diện mạng xã hội: danh sách các bài viết (cá nhân, bạn bè, theo dõi...)
 
+* Tính định mức dữ liệu còn lại
+
 * Đăng nhập tài khoản bằng khóa bí mật (không gửi khóa lên internet)
 
 * Cập nhật thông tin cá nhân (tên hiển thị)
