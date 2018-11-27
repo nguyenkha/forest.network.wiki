@@ -70,7 +70,7 @@ Forest Network là một mạng xã hội phi tập trung (decentralized social 
 
 2. Ứng dụng trên Android/iOS
 
-3. Trang khám phá (explorer) hiển thị các khối, nội dung giao dịch...
+3. Trang khám phá (explorer) hiển thị các khối, nội dung giao dịch, tình trạng các nút công cộng...
 
 4. Các chức năng khác dựa vào dữ liệu có được từ ứng dụng nâng cao
 
