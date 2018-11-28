@@ -78,7 +78,7 @@ Forest Network là một mạng xã hội phi tập trung (decentralized social 
 
 ## Cách đánh giá (còn cập nhật)
 
-* Ứng dụng đơn giản, điểm đạt được tối đa của đồ án là **7**
+* Ứng dụng đơn giản, điểm đạt được tối đa của đồ án là **6**
 
 * Ứng dụng đầy đủ, điểm tối đa đạt được là **10** (KHÔNG cần cài ứng dụng đơn giản)
 
