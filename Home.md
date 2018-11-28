@@ -22,7 +22,7 @@ Forest Network là một mạng xã hội phi tập trung (decentralized social 
 
 9. Giao dịch người dùng gửi lên hệ thống được gom thành những khối (block) và được nối vào khối trước đó. Toàn bộ các khối tạo thành một chuỗi khối (blockchain) chứa toàn bộ lịch sử của hệ thống
 
-10. Các khối được đồng bộ giữa các nút trong hệ thống, một số nút đặc biệt (validator) được giao quyền đề xuất và bình chọn để xác định khối tiếp theo sẽ được vào hệ thống, chu kỳ khoảng 3 giây/khối
+10. Các khối được đồng bộ giữa các nút trong hệ thống, một số nút đặc biệt (validator) được giao quyền đề xuất và bình chọn để xác định khối tiếp theo sẽ được vào hệ thống, chu kỳ khoảng 1 giây/khối
 
 ## Yêu cầu đồ án (sẽ cập nhật các yêu cầu cụ thể cho từng chức năng)
 
