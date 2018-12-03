@@ -32,7 +32,7 @@ const Transaction = vstruct([
 
 Tài khoản trong hệ thống được định danh bằng khóa công khai hoặc địa chỉ. Sử dụng thuật toán ed25519 và thư viện `stellar-base`. Để tạo ra một cặp khóa sử dụng lệnh:
 
-```
+```js
 const { Keypair } = require('stellar-base');
 
 const key = Keypair.random();
@@ -40,7 +40,17 @@ console.log(key.secret());
 console.log(key.publicKey());
 ```
 
-Một cặp khóa được tạo ra cần được tạo một tài khoản tương ứng bởi một tài khoản đã có sẵn trên hệ thống. Các thành viên cung cấp địa chỉ để được tạo tài khoản và chuyển tiền sử dụng để phát triển đồ án.
+Một cặp khóa được tạo ra cần được tạo một tài khoản tương ứng bởi một tài khoản đã có sẵn trên hệ thống. Các thành viên cung cấp địa chỉ (không được cung cấp khóa bí mật) để được tạo tài khoản và chuyển tiền sử dụng để phát triển đồ án.
 
 ## Chữ ký
 
+Sử dụng hàm sign của `Keypair` trên SHA256 của giao dịch (đã loại trừ chữ ký):
+
+```js
+tx.signature = Buffer.alloc(0);
+const data = Transaction.encode(tx);
+tx.signature = crypto
+  .createHash('sha256')
+  .update(data)
+  .digest();
+```
