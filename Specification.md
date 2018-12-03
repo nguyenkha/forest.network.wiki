@@ -72,6 +72,8 @@ Giao dịch của thể tìm thấy bằng cách sử dụng API `host/tx?hash=0
 
 ## Thao tác
 
+Lưu ý: Tham số thao tác cần được chuyển đổi thành `Buffer` trước khi đưa vào giao dịch.
+
 ### Tạo tài khoản
 
 ```js
