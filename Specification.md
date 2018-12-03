@@ -44,7 +44,7 @@ Một cặp khóa được tạo ra cần được tạo một tài khoản tư�
 
 ## Chữ ký
 
-Sử dụng hàm sign của `Keypair` trên SHA256 của giao dịch (đã loại trừ chữ ký):
+Sử dụng hàm sign của `Keypair` trên SHA256 của giao dịch (đã loại trừ chữ ký, điền 64 byte 0):
 
 ```js
 tx.signature = Buffer.alloc(64, 0);
@@ -54,4 +54,17 @@ const unsignedHash = crypto
   .update(data)
   .digest();
 tx.signature = key.sign(data);
+```
+
+## Mã giao dịch
+
+Một giao dịch được định danh bằng mã giao dịch là 20 bytes SHA256 của giao dịch:
+
+```js
+const hash = crypto.createHash('sha256')
+  .update(Transaction.encode(tx))
+  .digest()
+  .slice(0, 20)
+  .toString('hex')
+  .toUpperCase(); 
 ```
