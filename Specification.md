@@ -68,3 +68,49 @@ const hash = crypto.createHash('sha256')
   .toString('hex')
   .toUpperCase(); 
 ```
+Giao dịch của thể tìm thấy bằng cách sử dụng API `host/tx?hash=0x[hash]`
+
+## Thao tác
+
+### Tạo tài khoản
+
+```js
+const CreateAccountParams = vstruct([
+  { name: 'address', type: vstruct.Buffer(35) },
+]);
+```
+
+### Thanh toán
+
+```
+const PaymentParams = vstruct([
+  { name: 'address', type: vstruct.Buffer(35) },
+  { name: 'amount', type: vstruct.UInt64BE },
+]);
+```
+
+### Đăng nội dung
+
+```
+const EncryptionKey = vstruct([
+  { name: 'nonce', type: vstruct.Buffer(24) },
+  { name: 'box', type: vstruct.Buffer(42) },
+]);
+
+const PostParams = vstruct([
+  { name: 'content', type: vstruct.VarBuffer(vstruct.UInt16BE) },
+  { name: 'keys', type: vstruct.VarArray(vstruct.UInt8, EncryptionKey) }
+]);
+```
+
+Cho `keys = []` để đăng bài viết chế độ công khai (không mã hóa).
+
+### Cập nhật tài khoản
+
+```
+const UpdateAccountParams = vstruct([
+  { name: 'name', type: vstruct.VarString(vstruct.UInt8) },
+]);
+```
+
+Cập nhật tên hiển thị của tài khoản. 
