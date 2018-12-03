@@ -82,7 +82,7 @@ const CreateAccountParams = vstruct([
 
 ### Thanh toán
 
-```
+```js
 const PaymentParams = vstruct([
   { name: 'address', type: vstruct.Buffer(35) },
   { name: 'amount', type: vstruct.UInt64BE },
@@ -91,7 +91,7 @@ const PaymentParams = vstruct([
 
 ### Đăng nội dung
 
-```
+```js
 const EncryptionKey = vstruct([
   { name: 'nonce', type: vstruct.Buffer(24) },
   { name: 'box', type: vstruct.Buffer(42) },
@@ -107,7 +107,7 @@ Cho `keys = []` để đăng bài viết chế độ công khai (không mã hóa
 
 ### Cập nhật tài khoản
 
-```
+```js
 const UpdateAccountParams = vstruct([
   { name: 'name', type: vstruct.VarString(vstruct.UInt8) },
 ]);
