@@ -29,3 +29,18 @@ const Transaction = vstruct([
 * `signature`: Chữ ký
 
 ## Tài khoản
+
+Tài khoản trong hệ thống được định danh bằng khóa công khai hoặc địa chỉ. Sử dụng thuật toán ed25519 và thư viện `stellar-base`. Để tạo ra một cặp khóa sử dụng lệnh:
+
+```
+const { Keypair } = require('stellar-base');
+
+const key = Keypair.random();
+console.log(key.secret());
+console.log(key.publicKey());
+```
+
+Một cặp khóa được tạo ra cần được tạo một tài khoản tương ứng bởi một tài khoản đã có sẵn trên hệ thống. Các thành viên cung cấp địa chỉ để được tạo tài khoản và chuyển tiền sử dụng để phát triển đồ án.
+
+## Chữ ký
+
