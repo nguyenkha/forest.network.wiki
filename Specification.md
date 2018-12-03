@@ -47,10 +47,11 @@ Một cặp khóa được tạo ra cần được tạo một tài khoản tư�
 Sử dụng hàm sign của `Keypair` trên SHA256 của giao dịch (đã loại trừ chữ ký):
 
 ```js
-tx.signature = Buffer.alloc(0);
+tx.signature = Buffer.alloc(64, 0);
 const data = Transaction.encode(tx);
-tx.signature = crypto
+const unsignedHash = crypto
   .createHash('sha256')
   .update(data)
   .digest();
+tx.signature = key.sign(data);
 ```
