@@ -1,7 +1,15 @@
 # Public nodes
 
-Hiện tại có 4 public node đã cài đặt với máy chủ đặt tại Việt Nam, Mỹ, Pháp và Singapore:
+Hiện tại có 4 nút công cộng với máy chủ đặt tại Việt Nam, Mỹ, Pháp và Singapore:
 
 * [komodo.forest.network/](https://komodo.forest.network/)
 
 * [zebra.forest.network/](https://zebra.forest.network/)
+
+* [dragonfly.forest.network/](https://dragonfly.forest.network/)
+
+* [gorilla.forest.network/](https://gorilla.forest.network/)
+
+Tương ứng với P2P tại cổng *26656*
+
+Các nút chỉ hoạt động khi có tối thiểu +2/3 số nút online, nghĩa là 3/4 nút phải có tình trạng ổn định để hệ thống vận hành đúng.
