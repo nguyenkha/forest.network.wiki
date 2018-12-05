@@ -2,13 +2,13 @@
 
 Hiện tại có 4 nút công cộng với máy chủ đặt tại Việt Nam, Mỹ, Pháp và Singapore:
 
-* [komodo.forest.network/](https://komodo.forest.network/)
+* [komodo.forest.network](https://komodo.forest.network/)
 
-* [zebra.forest.network/](https://zebra.forest.network/)
+* [zebra.forest.network](https://zebra.forest.network/)
 
-* [dragonfly.forest.network/](https://dragonfly.forest.network/)
+* [dragonfly.forest.network](https://dragonfly.forest.network/)
 
-* [gorilla.forest.network/](https://gorilla.forest.network/)
+* [gorilla.forest.network](https://gorilla.forest.network/)
 
 Tương ứng với P2P tại cổng *26656*
 
