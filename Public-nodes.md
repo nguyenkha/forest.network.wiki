@@ -1,6 +1,6 @@
 # Public nodes
 
-Hiện tại có 5 nút công cộng với máy chủ đặt tại Việt Nam, Mỹ, Pháp, Nhật và Singapore:
+Hiện tại có 5 nút công cộng với máy chủ đặt tại Việt Nam, Mỹ, Pháp và Singapore:
 
 * [komodo.forest.network](https://komodo.forest.network/)
 
@@ -10,7 +10,6 @@ Hiện tại có 5 nút công cộng với máy chủ đặt tại Việt Nam, M
 
 * [gorilla.forest.network](https://gorilla.forest.network/)
 
-* [fox.forest.network](https://fox.forest.network/)
 
 Tương ứng với P2P tại cổng *26656*
 
