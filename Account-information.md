@@ -10,3 +10,5 @@ API dùng `per_page`, `page` và `total_count` để duyệt duyệt toàn bộ 
 Các thao tác khác chỉ tốn năng lượng, không sử dụng số dư tài khoản.
 
 Biến đếm (sequence), tăng 1 sau mỗi giao dịch phát sinh từ tài khoản, không thay đổi khi có các giao dịch khác liên đến tài khoản.
+
+Năng lượng (bandwidth) tính bằng công thức, sau mỗi giao dịch phát sinh từ tài khoản: [https://github.com/nguyenkha/forest.network/wiki/Currency-and-Energy](https://github.com/nguyenkha/forest.network/wiki/Currency-and-Energy)
