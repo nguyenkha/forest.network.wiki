@@ -10,7 +10,7 @@ Hiện tại có 5 nút công cộng với máy chủ đặt tại Việt Nam, M
 
 * [gorilla.forest.network](https://gorilla.forest.network/)
 
-* [fox.forest.network](https://fox.forest.network/) (nút không có quyền tham gia tạo block)
+* [fox.forest.network](https://fox.forest.network/) (nút không có quyền tham gia tạo khối, nhưng vẫn tiếp nhận được giao dịch)
 
 Tương ứng với P2P tại cổng *26656*
 
