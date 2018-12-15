@@ -128,7 +128,7 @@ Các key chuẩn:
 
 * `'name'`: `value.toString('utf-8')` là tên hiển thị của tài khoản trên mạng xã hội. Ví dụ: [https://forest.network/transactions/480F366CE167F70CFE674D6BAE054F63F46A0C4226E4BA487791475FCA9B1EAB](https://forest.network/transactions/480F366CE167F70CFE674D6BAE054F63F46A0C4226E4BA487791475FCA9B1EAB)
 
-* `'picture'`: `value` là dạng nhị phân của hình ảnh JPEG. Hiện tại các tài khoản bị giới hạn bandwidth ~ 21kB/24 tiếng, do đó chỉ cập nhật được hình ảnh tối đa ~20kB, phải resize kích thước hợp lý => sẽ bổ sung tiền cho các account
+* `'picture'`: `value` là dạng nhị phân của hình ảnh JPEG. Hiện tại các tài khoản bị giới hạn bandwidth ~ 21kB/24 tiếng, do đó chỉ cập nhật được hình ảnh tối đa ~20kB, phải resize kích thước hợp lý => sẽ bổ sung tiền cho các account. Ví dụ: [https://forest.network/transactions/0F6A2312C606A0B493638E5519E05CDBDB6EDB56B324345C9C1FF5C973D214E6](https://forest.network/transactions/0F6A2312C606A0B493638E5519E05CDBDB6EDB56B324345C9C1FF5C973D214E6) và hiển thị hình ảnh tài khoản [https://forest.network/accounts/GAO4J5RXQHUVVONBDQZSRTBC42E3EIK66WZA5ZSGKMFCS6UNYMZSIDBI](https://forest.network/accounts/GAO4J5RXQHUVVONBDQZSRTBC42E3EIK66WZA5ZSGKMFCS6UNYMZSIDBI)
 
 * `'followings'`: Giá trị của `key` là , `value` có cấu trúc như sau
 
