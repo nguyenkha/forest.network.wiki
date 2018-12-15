@@ -120,7 +120,7 @@ const UpdateAccountParams = vstruct([
 ]);
 ```
 
-Các thông tin của tài khoản có thể được cập nhật theo thời gian, `value` sau sẽ thay thế cho `value` trước đó nếu cùng `key`. Lưu ý: KHÔNG CÓ chức năng cập nhật public key của tài khoản, public key/private key của tài khoản gắn liền với 1 tài khoản và không thể thay đổi.
+Các thông tin của tài khoản có thể được cập nhật theo thời gian, `value` sau sẽ thay thế cho `value` trước đó nếu cùng `key`. Lưu ý: KHÔNG CÓ chức năng cập nhật khóa công khai/bí mật của tài khoản do không thể thay đổi.
 
 Các key chuẩn:
 
@@ -135,3 +135,4 @@ const Followings = vstruct([
   { name: 'addresses', type: vstruct.VarArray(vstruct.UInt16BE, vstruct.Buffer(35)) },
 ]);
 ```
+Dùng `base32` để chuyển về địa chỉ/khóa công khai của tài khoản được người dùng.
