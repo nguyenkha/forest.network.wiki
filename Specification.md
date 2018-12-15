@@ -111,6 +111,8 @@ const PlainTextContent = vstruct([
 
 Cho `keys = []` để đăng bài viết chế độ công khai (không mã hóa).
 
+Ví dụ: [https://forest.network/transactions/1B170AE893B1FA37AAF347780F59FE274B1CE2DE4DFE8B5D4115FD69ABE4B937](https://forest.network/transactions/1B170AE893B1FA37AAF347780F59FE274B1CE2DE4DFE8B5D4115FD69ABE4B937)
+
 ### Cập nhật tài khoản
 
 ```js
