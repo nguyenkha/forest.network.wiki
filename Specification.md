@@ -94,14 +94,18 @@ const PaymentParams = vstruct([
 ### Đăng nội dung
 
 ```js
-const EncryptionKey = vstruct([
-  { name: 'nonce', type: vstruct.Buffer(24) },
-  { name: 'box', type: vstruct.Buffer(42) },
-]);
-
 const PostParams = vstruct([
   { name: 'content', type: vstruct.VarBuffer(vstruct.UInt16BE) },
-  { name: 'keys', type: vstruct.VarArray(vstruct.UInt8, EncryptionKey) }
+  { name: 'keys', type: vstruct.VarArray(vstruct.UInt8, vstruct.Buffer(42)) },
+]);
+```
+
+`content` được tổ chức theo cấu trúc như sau. Hiện tại `type` là `1` tương ứng với nội dung text đơn giản:
+
+```js
+const PlainTextContent = vstruct([
+  { name: 'type', type: vstruct.UInt8 },
+  { name: 'text', type: vstruct.VarString(vstruct.UInt16BE) },
 ]);
 ```
 
@@ -111,8 +115,23 @@ Cho `keys = []` để đăng bài viết chế độ công khai (không mã hóa
 
 ```js
 const UpdateAccountParams = vstruct([
-  { name: 'name', type: vstruct.VarString(vstruct.UInt8) },
+  { name: 'key', type: vstruct.VarString(vstruct.UInt8) },
+  { name: 'value', type: vstruct.VarBuffer(vstruct.UInt16BE) },
 ]);
 ```
 
-Cập nhật tên hiển thị của tài khoản. 
+Các thông tin của tài khoản có thể được cập nhật theo thời gian, `value` sau sẽ thay thế cho `value` trước đó nếu cùng `key`. Lưu ý: KHÔNG CÓ chức năng cập nhật public key của tài khoản, public key/private key của tài khoản gắn liền với 1 tài khoản và không thể thay đổi.
+
+Các key chuẩn:
+
+* `'name'`: `value.toString('utf-8')` là tên hiển thị của tài khoản trên mạng xã hội
+
+* `'picture'`: `value` là dạng nhị phân của hình ảnh JPEG. Hiện tại các tài khoản bị giới hạn bandwidth ~ 21kB/24 tiếng, do đó chỉ cập nhật được hình ảnh tối đa ~20kB, phải resize kích thước hợp lý => sẽ bổ sung tiền cho các account
+
+* `'followings'`: Giá trị của `key` là , `value` có cấu trúc như sau
+
+```js
+const Followings = vstruct([
+  { name: 'addresses', type: vstruct.VarArray(vstruct.UInt16BE, vstruct.Buffer(35)) },
+]);
+```
