@@ -38,4 +38,4 @@ Hạn chế ảnh chụp màn hình: khó đọc, không thể sao chép... Tham
 
 - **Năng lượng**: Tương ứng với số kB một tài khoản được tải lên hệ thống trong khung 24 giờ. Nhằm tránh một tài khoản xả "rác" vào hệ thống và sử dụng mạng xã hội một cách hợp lý
 
-- **Số dư bị khóa**: Tài khoản phải bảo đảm số dư tối thiểu có thể quy đổi ra số năng luợng đã sử dụng. Do đó, một tài khoản sẽ bị khóa ít nhất bằng kích thước tối thiểu của một giao dịch chuyển khoản (155 bytes) ~ 733819 CEL = 0.00733819 TRE
+- **Số dư bị khóa**: Tài khoản phải bảo đảm số dư tối thiểu có thể quy đổi ra số năng luợng đã sử dụng. Do đó, một tài khoản sẽ bị khóa ít nhất bằng kích thước tối thiểu của một giao dịch chuyển khoản 155 bytes ~ 733819 CEL = 0.00733819 TRE
