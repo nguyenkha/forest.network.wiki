@@ -14,7 +14,7 @@
 
 ## 2. Full app làm sao có được thông tin tài khoản?
 
-Đọc qua tất cả các khối và các giao dịch có trong các khối (lưu ý, kiểm tra giao dịch có thành công không). Cập nhật CSL theo nội dung giao dịch.
+Đọc qua tất cả các khối và các giao dịch có trong các khối (lưu ý, kiểm tra giao dịch có thành công không). Cập nhật CSLD theo nội dung giao dịch. Full app có đầy đủ thông tin của mọi tài khoản.
 
 Ví dụ: Giao dịch thất bại [https://forest.network/transactions/9A2A394D045844DF93116343781862E0837F040AF1A83255F758C275B51E4F54](https://forest.network/transactions/9A2A394D045844DF93116343781862E0837F040AF1A83255F758C275B51E4F54)
 
