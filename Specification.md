@@ -126,7 +126,7 @@ Các thông tin của tài khoản có thể được cập nhật theo thời g
 
 Các key chuẩn:
 
-* `'name'`: `value.toString('utf-8')` là tên hiển thị của tài khoản trên mạng xã hội
+* `'name'`: `value.toString('utf-8')` là tên hiển thị của tài khoản trên mạng xã hội. Ví dụ: [https://forest.network/transactions/480F366CE167F70CFE674D6BAE054F63F46A0C4226E4BA487791475FCA9B1EAB](https://forest.network/transactions/480F366CE167F70CFE674D6BAE054F63F46A0C4226E4BA487791475FCA9B1EAB)
 
 * `'picture'`: `value` là dạng nhị phân của hình ảnh JPEG. Hiện tại các tài khoản bị giới hạn bandwidth ~ 21kB/24 tiếng, do đó chỉ cập nhật được hình ảnh tối đa ~20kB, phải resize kích thước hợp lý => sẽ bổ sung tiền cho các account
 
