@@ -19,3 +19,10 @@
 Ví dụ: Giao dịch thất bại [https://forest.network/transactions/9A2A394D045844DF93116343781862E0837F040AF1A83255F758C275B51E4F54](https://forest.network/transactions/9A2A394D045844DF93116343781862E0837F040AF1A83255F758C275B51E4F54)
 
 Giao dịch thất bại không tăng biến đếm, không trừ năng lượng của tài khoản và không có xuất hiện trong danh sách giao dịch của tài khoản khi dùng `tx_search`.
+
+## 3. Các cách biểu diễn hiển thị?
+
+* Hex: Thập lục phân, có dạng `0x01234567789abcef`, không phân biệt hoa thường. Encode: `buffer.toString('hex`)`. Decode: `Buffer.from(s, 'hex')`
+
+* Base64: Dùng 64 ký tự để mã hóa thường xuất hiện dấu `=` trong chuỗi. Encode: `buffer.toString('base64`)`. Decode: `Buffer.from(s, 'base64')`
+
