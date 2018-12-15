@@ -31,3 +31,11 @@ Số ký tự khi biểu diễn bằng hex và base64 luôn dài hơn số byte 
 ## 4. Định dạng github issue
 
 Hạn chế ảnh chụp màn hình: khó đọc, không thể sao chép... Tham khảo cách sử dụng Markdown: [https://guides.github.com/features/mastering-markdown/](https://guides.github.com/features/mastering-markdown/)
+
+## 5. Tại sao lại có các giới hạn?
+
+- **Biến đếm tăng sau mỗi giao dịch**: Mỗi tài khoản chỉ có thể thực hiện tối đa 1 giao dịch trong 1 khối (1 giây), nếu vào trong 1 khối thì các giao dịch sau giao dịch đầu tiên sẽ bị thất bại. Một người dùng bình thường không thể có những thao tác quá nhanh
+
+- **Năng lượng**: Tương ứng với số kB một tài khoản được tải lên hệ thống trong khung 24 giờ. Nhằm tránh một tài khoản xả "rác" vào hệ thống và sử dụng mạng xã hội một cách hợp lý
+
+- **Số dư bị khóa**: Tài khoản phải bảo đảm số dư tối thiểu có thể quy đổi ra số năng luợng đã sử dụng. Do đó, một tài khoản sẽ bị khóa ít nhất bằng kích thước tối thiểu của một giao dịch chuyển khoản (155 bytes) ~ 733819 CEL = 0.00733819 TRE
