@@ -22,9 +22,11 @@ Giao dịch thất bại không tăng biến đếm, không trừ năng lượng
 
 ## 3. Các cách biểu diễn hiển thị?
 
-* Hex: Thập lục phân, có dạng `0x01234567789abcef`, không phân biệt hoa thường. Encode: `buffer.toString('hex')`. Decode: `Buffer.from(s, 'hex')`
+* **Hex**: Thập lục phân, có dạng `0x01234567789abcef`, không phân biệt hoa thường. Encode: `buffer.toString('hex')`. Decode: `Buffer.from(s, 'hex')`
 
-* Base64: Dùng 64 ký tự để mã hóa thường xuất hiện dấu `=` trong chuỗi. Encode: `buffer.toString('base64')`. Decode: `Buffer.from(s, 'base64')`
+* **Base64**: Dùng 64 ký tự để mã hóa thường xuất hiện dấu `=` trong chuỗi. Encode: `buffer.toString('base64')`. Decode: `Buffer.from(s, 'base64')`
+
+Số ký tự khi biểu diễn bằng hex và base64 luôn dài hơn số byte biểu diễn. Dữ liệu lấy ra từ API của node hầu hết ở dạng base64 và hash ở dạng hex.
 
 ## 4. Định dạng github issue
 
