@@ -80,3 +80,5 @@
 - Ứng dụng mobile
 
 - Mã hóa nội dùng bài viết, tương tác (sẽ cung cấp đặc tả)
+
+- Tự động chuyển ký tự thành emoji
