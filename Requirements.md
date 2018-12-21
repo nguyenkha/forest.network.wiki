@@ -22,7 +22,7 @@
 
 - Tự động tải thêm khi kéo đến cuối trang
 
-- Thể hiện số lượng các hoạt động khác mới và cho phép người dùng nhấn vào để tải thêm
+- Thể hiện các hoạt động khác mới và cho phép người dùng nhấn vào để tải thêm
 
 - Có thể nhấn vào để xem trang cá nhân của tài khoản hoặc thông tin giao dịch (trên explorer)
 
