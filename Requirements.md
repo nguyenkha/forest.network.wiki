@@ -20,19 +20,21 @@
 
 - Thể hiện các bài viết, bình luận, tương tác (reaction) kèm theo của người dùng và những người được người dùng đưa vào danh sách theo dõi
 
+- Có thể nhấn vào để xem trang cá nhân của tài khoản hoặc thông tin giao dịch (trên explorer)
+
 - Cho phép bình luận và tương tác với các bài viết
 
 ## Trang cá nhân
 
-- Tương tự dòng thời gian nhưng chỉ bao gồm bài viết cá nhân
+- Tương tự dòng thời gian nhưng chỉ bao gồm bài viết cá nhân (người dùng hoặc người khác)
 
 - Thể hiện hình ảnh kèm tên tài khoản (tương tự facebook)
 
-- Đăng nội dung mới
+- Đăng nội dung mới (người dùng)
 
-- Cập nhật hình ảnh cá nhân, việc thay đổi kích thước ảnh cho phù hợp có thể thực hiện tại trình duyệt hoặc máy chủ
+- Cập nhật hình ảnh cá nhân, việc thay đổi kích thước ảnh cho phù hợp có thể thực hiện tại trình duyệt hoặc máy chủ (người dùng)
 
-- Cập nhật danh sách theo dõi
+- Cập nhật danh sách theo dõi (người dùng)
 
 ## Giao dịch tài khoản
 
@@ -55,10 +57,18 @@
 
 - Thông báo lỗi với người dùng khi giao dịch thất bại (thiếu số dư, thiếu năng lượng, sai biến đếm). Trường hợp sai biến đếm thì phải cập nhật lại cho đúng
 
+- Thời gian phản hồi hợp lý: Lưu ý với các ứng dụng chỉ làm trên trình duyệt cần chú ý đến số yêu cầu gửi đến các nút thông tin, tránh phải lấy quá nhiều dữ liệu để hiển thị đủ thông tin
+
+- Tham khảo cách tương tác với người dung của twitter, facebook
+
 ## Điểm cộng
 
-- Chạy trên host
+- Chạy trên máy chủ
 
 - Chạy nút riêng
 
-...
+- Hashtag (có trang theo dõi hashtag)
+
+- Tìm kiếm thông tin (bài viết, người dùng)
+
+- Ứng dụng mobile
