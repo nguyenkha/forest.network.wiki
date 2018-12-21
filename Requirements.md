@@ -78,3 +78,5 @@
 - Tìm kiếm thông tin (bài viết, người dùng)
 
 - Ứng dụng mobile
+
+- Mã hóa nội dùng bài viết, tương tác (sẽ cung cấp đặc tả)
