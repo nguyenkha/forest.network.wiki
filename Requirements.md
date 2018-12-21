@@ -18,7 +18,11 @@
 
 ## Dòng thời gian (News feed)
 
-- Thể hiện các bài viết, bình luận, tương tác (reaction) kèm theo của người dùng và những người được người dùng đưa vào danh sách theo dõi
+- Thể hiện các bài viết, bình luận, tương tác (reaction) kèm theo của người dùng và những người được người dùng đưa vào danh sách theo dõi theo thứ tự thời gian gần đến xa
+
+- Tự động tải thêm khi kéo đến cuối trang
+
+- Thể hiện số lượng bài viết mới và cho phép người dùng nhấn vào để tải các bài viết mới
 
 - Có thể nhấn vào để xem trang cá nhân của tài khoản hoặc thông tin giao dịch (trên explorer)
 
@@ -28,7 +32,9 @@
 
 - Tương tự dòng thời gian nhưng chỉ bao gồm bài viết cá nhân (người dùng hoặc người khác)
 
-- Thể hiện hình ảnh kèm tên tài khoản (tương tự facebook)
+- Thể hiện hình ảnh kèm tên tài khoản (người dùng hoặc người khác)
+
+- Chọn theo dõi/bỏ theo dõi (người khác)
 
 - Đăng nội dung mới (người dùng)
 
@@ -38,7 +44,7 @@
 
 ## Giao dịch tài khoản
 
-- Thể hiện danh sách các giao dịch tiền trên tài khoản, không bao gồm các hoạt động khác (tương tự tài khoản ngân hàng)
+- Thể hiện danh sách các giao dịch tiền trên tài khoản, không bao gồm các hoạt động khác (tương tự tài khoản ngân hàng) và liên kết tới giao dịch trên explorer
 
 - Thực hiện giao dịch chuyển khoản đến tài khoản khác (nhập khóa công khai/tìm theo tên)
 
