@@ -18,19 +18,19 @@
 
 ## Dòng thời gian (News feed)
 
-- Thể hiện các bài viết, bình luận, tương tác (reaction) kèm theo của người dùng và những người được người dùng đưa vào danh sách theo dõi theo thứ tự thời gian gần đến xa
+- Thể hiện các hoạt động khác (tham khảo explorer), bình luận, tương tác (reaction) kèm theo của người dùng và những người được người dùng đưa vào danh sách theo dõi theo thứ tự thời gian gần đến xa
 
 - Tự động tải thêm khi kéo đến cuối trang
 
-- Thể hiện số lượng bài viết mới và cho phép người dùng nhấn vào để tải các bài viết mới
+- Thể hiện số lượng các hoạt động khác mới và cho phép người dùng nhấn vào để tải thêm
 
 - Có thể nhấn vào để xem trang cá nhân của tài khoản hoặc thông tin giao dịch (trên explorer)
 
-- Cho phép bình luận và tương tác với các bài viết
+- Cho phép bình luận và tương tác với các hoạt động khác
 
 ## Trang cá nhân
 
-- Tương tự dòng thời gian nhưng chỉ bao gồm bài viết cá nhân (người dùng hoặc người khác)
+- Tương tự dòng thời gian nhưng chỉ bao gồm của cá nhân (người dùng hoặc người khác)
 
 - Thể hiện hình ảnh kèm tên tài khoản (người dùng hoặc người khác)
 
