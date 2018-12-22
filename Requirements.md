@@ -67,6 +67,8 @@
 
 - Tham khảo cách tương tác với người dung của twitter, facebook
 
+- Tránh lỗi XSS khi hiển thị nội dung
+
 ## Điểm cộng
 
 - Chạy trên máy chủ
