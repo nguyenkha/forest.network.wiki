@@ -138,3 +138,35 @@ const Followings = vstruct([
 ]);
 ```
 Dùng `base32` để chuyển về địa chỉ/khóa công khai của tài khoản được người dùng.
+
+### Tương tác
+
+```js
+const InteractParams = vstruct([
+  { name: 'object', type: vstruct.Buffer(32) },
+  { name: 'content', type: vstruct.VarBuffer(vstruct.UInt16BE) },
+]);
+```
+
+Object là mã giao dịch của hoạt động (giao dịch/bài viết) được tương tác. Hiện tại có 2 loại nội dung tương tác:
+
+* `PlainTextContent` (tham khảo phần đăng nội dung): `type` bằng 1, bình luận trên hoạt động
+
+* `ReactContent`: `type` bằng 2, phản ứng hoạt động, nếu trước đó đã có phản ứng thì phản ứng sau sẽ THAY THẾ phản ứng trước
+
+```js
+const ReactContent = vstruct([
+  { name: 'type', type: vstruct.UInt8 },
+  { name: 'reaction', type: vstruct.UInt8 },
+]);
+```
+
+  - `reaction = 0`: Không phản ứng (hủy bỏ phản ứng trước đó)
+  - `reaction = 1`: Like
+  - `reaction = 2`: Love
+  - `reaction = 3`: Haha
+  - `reaction = 4`: Wow
+  - `reaction = 5`: Sad
+  - `reaction = 6`: Angry
+
+Gợi ý: Tạo struct `Content` chỉ với thuộc tính `type` để biết loại của nội dung hoặc `try... catch` từng loại (tham khảo các dò phiên bản giao dịch ở máy chủ)
