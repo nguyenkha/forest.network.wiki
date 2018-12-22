@@ -32,7 +32,7 @@
 
 - Tương tự dòng thời gian nhưng chỉ bao gồm của cá nhân (người dùng hoặc người khác)
 
-- Thể hiện hình ảnh kèm tên tài khoản (người dùng hoặc người khác)
+- Thể hiện hình ảnh kèm tên tài khoản và danh sách tài khoản đang được người đó theo dõi (người dùng hoặc người khác)
 
 - Chọn theo dõi/bỏ theo dõi (người khác)
 
